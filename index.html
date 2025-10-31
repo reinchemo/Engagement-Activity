@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ad Campaign Performance Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="theme-toggle">
+        <button id="themeBtn"><i class="fas fa-moon"></i></button>
+    </div>
+
+    <header class="hero-header">
+        <div class="header-content">
+            <h1>Ad Campaign Performance Dashboard</h1>
+            <p>Track, analyze, and optimize your advertising performance in real-time</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Products Gallery -->
+        <section class="products-section">
+            <h2>Featured Products</h2>
+            <div class="products-grid" id="productsContainer">
+                <!-- Dynamic product cards -->
+            </div>
+        </section>
+
+        <!-- Real-time Metrics -->
+        <section class="live-metrics">
+            <h2>Live Campaign Metrics</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-mouse-pointer"></i></div>
+                    <div class="metric-info">
+                        <h3>Total Clicks</h3>
+                        <p class="metric-value" id="totalClicks">0</p>
+                        <p class="metric-change" id="clickChange">+0% today</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <div class="metric-info">
+                        <h3>Conversions</h3>
+                        <p class="metric-value" id="totalConversions">0</p>
+                        <p class="metric-change" id="conversionChange">+0% today</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-dollar-sign"></i></div>
+                    <div class="metric-info">
+                        <h3>Revenue</h3>
+                        <p class="metric-value" id="totalRevenue">$0</p>
+                        <p class="metric-change" id="revenueChange">+0% today</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="metric-info">
+                        <h3>CTR</h3>
+                        <p class="metric-value" id="ctrRate">0%</p>
+                        <p class="metric-change" id="ctrChange">+0% today</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Charts -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <div class="chart-header">
+                    <h3>Performance Overview</h3>
+                    <div class="chart-controls">
+                        <button class="chart-btn active" data-chart="clicks">Clicks</button>
+                        <button class="chart-btn" data-chart="revenue">Revenue</button>
+                        <button class="chart-btn" data-chart="conversions">Conversions</button>
+                    </div>
+                </div>
+                <canvas id="mainChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalContent">
+                <!-- Dynamic modal content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
